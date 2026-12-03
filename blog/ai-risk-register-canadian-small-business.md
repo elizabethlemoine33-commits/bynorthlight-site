@@ -23,6 +23,8 @@ related_reading:
     url: /blog/ai-policy-template-canadian-small-business
   - title: "Implementing AI Without Breaking Canadian Privacy Law: A PIPEDA Guide"
     url: /blog/pipeda-privacy-first-ai-canada
+  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+    url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What is an AI risk register?"
     a: "A central record of the risks that come from the AI you use: what could go wrong, how likely and how bad it would be, what you decided to do about it, and who owns it. NIST defines a risk register as a central record of current risks and related information for a given scope or organization."
