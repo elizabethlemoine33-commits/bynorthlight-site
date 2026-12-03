@@ -41,12 +41,14 @@ faq:
   <ul>
     <li>Northlight Advisory Services is nominated in Canada in three TechBehemoths Awards 2026 categories: Artificial Intelligence, AI Strategy and LLM Integration.</li>
     <li>Half of each result is the public vote and half is the EXO Score, which votes cannot move.</li>
-    <li>If you would like to vote, the one I am asking for is AI Strategy. A vote counts once you confirm it from the email you receive.</li>
+    <li>If you would like to vote, please vote in the AI Strategy category. A vote counts once you confirm it from the email you receive.</li>
     <li>Voting closes December 13 and winners are announced December 15. I will update this post with the result.</li>
   </ul>
 </div>
 
-This news was unexpected. Northlight is in its first year, and being nominated in one category would have been more than I had hoped for. We have been nominated in three. I am honoured, and grateful.
+This news was unexpected. Getting the email from TechBehemoths to let me know that Northlight Advisory Services had been nominated made me stop and pause, and think about so many things.
+
+Northlight is in its first year. I did not expect, dream or even hope that there would be a nomination this year. Being nominated in three categories has left me honoured, grateful and thankful.
 
 ## What are the TechBehemoths Awards?
 
@@ -61,10 +63,14 @@ So this nomination comes from the people behind that profile: the clients who le
 ## Which three categories is Northlight nominated in?
 
 <div class="answer-block">
-<p>Artificial Intelligence, AI Strategy and LLM Integration, all in Canada.</p>
+<p>Artificial Intelligence, AI Strategy and LLM Integration, all in Canada. TechBehemoths describes only the first.</p>
 </div>
 
-The nominee pages list 31 companies in Artificial Intelligence in Canada, and two each in AI Strategy and LLM Integration. It is a nomination, not a win, and it is one platform's award. I am glad of it all the same.
+The nominee pages list 31 companies in Artificial Intelligence in Canada. AI Strategy and LLM Integration each have two, so there is one other company in each. Good for them if they win. We have already done more than I thought we would.
+
+AI Strategy and LLM Integration are both new categories this year. TechBehemoths says it added them, along with four others, to cover services in high demand in 2026.
+
+I would love to tell you more about what each category covers, but TechBehemoths only describes one. It describes AI services as work that uses algorithms and machine learning to simulate human intelligence, such as natural language processing, AR/VR development, data analysis and virtual assistants. It says AI is often tied to related services like data science, big data analytics and sales automation. I looked for the same kind of description for AI Strategy and LLM Integration and could not find one. Once you pick AI in the services list, it does not go any deeper. That is a shame.
 
 ## How does the voting work?
 
@@ -79,7 +85,7 @@ Votes are only half of it. TechBehemoths says half of each result is the public 
 ## Which vote am I asking for?
 
 <div class="answer-block">
-<p>AI Strategy. If you would like to vote for Northlight, <a href="https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy" rel="noopener">this is the link</a>.</p>
+<p>If you would like to vote, please vote in the <a href="https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy" rel="noopener">AI Strategy</a> category.</p>
 </div>
 
 If you have worked with me, read my writing, or simply think it has earned it, I would be grateful for your vote in [AI Strategy](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy){:rel="noopener"}. Please check that the page says AI Strategy before you click Vote, then confirm it from your email. If it is not for you, there is no pressure at all.
