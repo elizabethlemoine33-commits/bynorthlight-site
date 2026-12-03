@@ -58,17 +58,17 @@ Northlight is in its first year. I did not expect, dream or even hope that there
 
 This is the sixth edition. TechBehemoths has run the awards since 2021 and gives one a year. It says the award cannot be bought: participation is free, and no plan, free or paid, buys a nomination or a win.
 
-There is nothing to apply for. TechBehemoths says nominees are selected from what their profiles show and how buyers engage with them. Each company competes in its home country and in one to three service categories. The full rules are on the [TechBehemoths Awards 2026 Rules and FAQ page](https://techbehemoths.com/blog/techbehemoths-awards-2026-rules-faq){:rel="noopener"}.
+TechBehemoths says it brings together more than 60,500 IT companies and agencies and over a million users worldwide. There is nothing to apply for. TechBehemoths says nominees are selected from what their profiles show and how buyers engage with them. Each company competes in its home country and in one to three service categories. The full rules are on the [TechBehemoths Awards 2026 Rules and FAQ page](https://techbehemoths.com/blog/techbehemoths-awards-2026-rules-faq){:rel="noopener"}.
 
 ## How big is this year's field?
 
 <div class="answer-block">
-<p>7,100 nominees from 78 countries, across 26 service categories. Canada has 311 of them, with nominees in every category.</p>
+<p>7,100 nominees from 78 countries, across 26 service categories. Canada has 311 of them, and is the only country with nominees in every category.</p>
 </div>
 
-Those are the figures on the TechBehemoths Awards pages as of December 3, 2026. Canada's 311 nominees span all 26 service categories. That is not true of every country. The United States has 1,251 nominees across 25 categories, the United Kingdom 759 across 25, India 964 across 24, Germany 115 across 23 and France 42 across 20.
+Those are the figures on the TechBehemoths Awards pages as of December 3, 2026. Canada's 311 nominees span all 26 service categories, and no other country does. The next closest are Australia, the United Kingdom and the United States, each with nominees in 25. The United States has 1,251 nominees, the United Kingdom 759, and Australia 225. India has 964 across 24 categories, Germany 115 across 23 and France 42 across 20.
 
-I did not check all 78 countries, so I cannot tell you Canada is the only one with nominees in every category. Of the ones I did look at, it was. I think that is exciting.
+I think that is exciting.
 
 ## Which three categories is Northlight nominated in?
 
