@@ -1,0 +1,101 @@
+---
+layout: post
+title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+seo_title: "TechBehemoths Awards 2026 Nomination"
+description: "Northlight Advisory Services is nominated in three TechBehemoths Awards 2026 categories. How voting works, what counts, and how to vote if you'd like to."
+og_title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+og_description: "Northlight Advisory Services is nominated in three TechBehemoths Awards 2026 categories. How voting works, what counts, and how to vote if you'd like to."
+date: 2026-12-03
+date_modified: "2026-12-03"
+published_time: "2026-12-03T00:00:00.000Z"
+permalink: /blog/techbehemoths-awards-2026-nomination
+source_label: "Blog · Essay"
+source_class: source-essay
+read_time: 3
+tags:
+  - "AI strategy"
+  - "Canadian business"
+  - "Building"
+related_reading:
+  - title: "58% of Canadian Businesses Use AI. Got a Strategy?"
+    url: /blog/canadian-businesses-ai-adoption-strategy
+  - title: "Your AI Strategy Is Running on the Wrong Clock"
+    url: /blog/ai-strategy-wrong-clock
+  - title: "How to Choose an AI Advisor Who Won't Waste Your Time"
+    url: /blog/how-to-choose-ai-advisor-consultant
+faq:
+  - q: "Who can vote for Northlight in the TechBehemoths Awards 2026?"
+    a: "Anyone. According to TechBehemoths' rules, you do not need to be registered on the platform, and you can vote from any country. A vote counts only once it is confirmed from the email you receive."
+  - q: "Which category is Elizabeth asking people to vote in?"
+    a: "AI Strategy. Northlight is also nominated in Artificial Intelligence and LLM Integration, and those pages are linked in the post for anyone curious. There is no ask for them."
+  - q: "Does the company with the most votes win?"
+    a: "Not on votes alone. TechBehemoths says half of each result is the public vote and half is the company's EXO Score at the close of voting. The EXO Score is calculated from 21 metrics, and votes cannot move it."
+  - q: "When does voting close, and when are the winners announced?"
+    a: "Voting closes on December 13, 2026, and winners are announced on December 15, 2026. Elizabeth will update this post with the result."
+  - q: "Can a company pay for a nomination or a win?"
+    a: "No, according to TechBehemoths. It says participation is free and no plan, free or paid, buys a nomination or an award. Paid votes, bots, fake accounts and spamming people for votes can get a company disqualified."
+---
+
+<div class="at-a-glance" role="note">
+  <h2>At a Glance</h2>
+  <ul>
+    <li>Northlight Advisory Services is nominated in Canada in three TechBehemoths Awards 2026 categories: Artificial Intelligence, AI Strategy and LLM Integration.</li>
+    <li>Half of each result is the public vote and half is the EXO Score, which votes cannot move.</li>
+    <li>If you would like to vote, the one I am asking for is AI Strategy. A vote counts once you confirm it from the email you receive.</li>
+    <li>Voting closes December 13 and winners are announced December 15. I will update this post with the result.</li>
+  </ul>
+</div>
+
+This news was unexpected. Northlight is in its first year, and being nominated in one category would have been more than I had hoped for. We have been nominated in three. I am honoured, and grateful.
+
+## What are the TechBehemoths Awards?
+
+<div class="answer-block">
+<p>A yearly award from TechBehemoths, a platform for finding tech and service companies. Nobody applies and nobody pays: nominees are chosen from what their profiles show.</p>
+</div>
+
+TechBehemoths says nominees are selected from what their profiles show, including client reviews, recent projects and how buyers engage with the profile. Each company competes in its home country and in one to three service categories. The full rules are on the [TechBehemoths Awards 2026 Rules and FAQ page](https://techbehemoths.com/blog/techbehemoths-awards-2026-rules-faq){:rel="noopener"}.
+
+So this nomination comes from the people behind that profile: the clients who left reviews and the buyers who took a look. Thank you.
+
+## Which three categories is Northlight nominated in?
+
+<div class="answer-block">
+<p>Artificial Intelligence, AI Strategy and LLM Integration, all in Canada.</p>
+</div>
+
+The nominee pages list 31 companies in Artificial Intelligence in Canada, and two each in AI Strategy and LLM Integration. It is a nomination, not a win, and it is one platform's award. I am glad of it all the same.
+
+## How does the voting work?
+
+<div class="answer-block">
+<p>Anyone can vote, from any country. A vote counts only once you confirm it from the email you receive.</p>
+</div>
+
+Per TechBehemoths' rules, you do not need an account. You open the vote page, choose Vote, and then confirm the vote from the email that arrives. Until voting closes, a vote can be withdrawn and given to another company.
+
+Votes are only half of it. TechBehemoths says half of each result is the public vote and half is the company's EXO Score, which is calculated from 21 metrics and cannot be moved by votes. A vote is a kind word. It is not the whole decision, and I am glad of that.
+
+## Which vote am I asking for?
+
+<div class="answer-block">
+<p>AI Strategy. If you would like to vote for Northlight, <a href="https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy" rel="noopener">this is the link</a>.</p>
+</div>
+
+If you have worked with me, read my writing, or simply think it has earned it, I would be grateful for your vote in [AI Strategy](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy){:rel="noopener"}. Please check that the page says AI Strategy before you click Vote, then confirm it from your email. If it is not for you, there is no pressure at all.
+
+We are also nominated in [Artificial Intelligence](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=artificial-intelligence){:rel="noopener"} and [LLM Integration](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=llm-integration){:rel="noopener"}. Those pages are there if you are curious. I am not asking for votes in them.
+
+I am not offering anything in return for a vote, and no one should. TechBehemoths disqualifies companies for paid votes, bots, fake accounts and spamming people for votes. I am only asking here and on LinkedIn.
+
+## When will we know the result?
+
+<div class="answer-block">
+<p>Voting closes December 13 and winners are announced December 15.</p>
+</div>
+
+I will update this post on December 15 with how it went, whichever way it goes.
+
+If you would like to know what I mean by AI strategy for a small business, I wrote about it in [58% of Canadian Businesses Use AI. Got a Strategy?](/blog/canadian-businesses-ai-adoption-strategy) and [Your AI Strategy Is Running on the Wrong Clock](/blog/ai-strategy-wrong-clock).
+
+Thank you for reading, and for anything you decide to do with it.
