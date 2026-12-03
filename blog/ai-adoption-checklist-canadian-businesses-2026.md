@@ -29,6 +29,8 @@ related_reading:
     url: /blog/best-ai-tools-canadian-small-businesses-2026
   - title: "Shadow AI Is the New Shadow IT — What Leaders Need to Know"
     url: /blog/shadow-ai-is-the-new-shadow-it
+  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+    url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What's the biggest mistake Canadian businesses make when adopting AI?"
     a: "The biggest mistake is adopting AI because they feel they should, not because they've identified a specific problem it will solve. KPMG Canada found that only 2% of Canadian businesses have seen a return on their AI investments. Businesses that succeed start by naming one concrete operational pain point and defining what success looks like in measurable terms before they evaluate any tools."

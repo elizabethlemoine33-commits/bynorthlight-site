@@ -29,6 +29,8 @@ related_reading:
     url: /blog/your-agents-need-a-chain-of-command
   - title: "Your AI Isn't Underperforming. It's Working Blind."
     url: /blog/ai-isnt-underperforming-working-blind
+  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+    url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What does shadow AI actually look like in a small business?"
     a: "Your marketing manager pastes customer lists into ChatGPT to draft segmentation copy. Your finance analyst runs forecasting data through a personal Claude account. Three developers use GitHub Copilot on company code through their personal Gmail. None asked permission — because nobody told them what was acceptable, what data could leave the perimeter, or who to ask. Seventy-eight per cent of AI users bring their own tools to work. They're solving problems now, not waiting for IT."

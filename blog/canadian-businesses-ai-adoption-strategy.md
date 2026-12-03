@@ -26,8 +26,6 @@ related_reading:
     url: /blog/shadow-ai-is-the-new-shadow-it
   - title: "The Real ROI of AI for Canadian SMBs"
     url: /blog/ai-roi-canadian-smb
-  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
-    url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What is the difference between the 58% and 19.2% AI adoption figures?"
     a: "They're measuring different things. NOVIPRO's 2026 IT Trends Report found 58% of Canadian companies are using AI solutions in any capacity — including pilots and early experiments. Statistics Canada's Q2 2026 data puts AI use in actual production of goods and services at 19.2%, which is a narrower, harder standard. Both figures are accurate. The 39-point gap between them is where most Canadian businesses actually live: using tools, without much structure around them."

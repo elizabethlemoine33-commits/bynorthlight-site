@@ -22,8 +22,6 @@ related_reading:
     url: /blog/ai-roi-canadian-smb
   - title: "How to Choose an AI Advisor for Your Canadian Business"
     url: /blog/how-to-choose-ai-advisor-consultant
-  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
-    url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What does Canada's $2.3 billion AI investment actually mean?"
     a: "Only 12% of Canadian businesses use AI in core operations. The strategy targets 60% in ten years. But the framing misses the core problem: most non-adopters are not avoiding AI because it scares them — they genuinely cannot see how it applies to what they make or do. The strategy literacy programs solve the wrong problem for most small businesses they are trying to reach."
