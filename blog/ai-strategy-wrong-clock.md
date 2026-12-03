@@ -23,6 +23,8 @@ related_reading:
     url: /blog/ai-roi-canadian-smb
   - title: "How to Choose an AI Advisor Who Won't Waste Your Time"
     url: /blog/how-to-choose-ai-advisor-consultant
+  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+    url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "Why does annual AI strategy planning break down?"
     a: "Annual planning works when capability changes predictably. AI capability doesn't — it's improving on a scaling-law curve, not a linear one. A strategy written in January is answering questions about a world that may no longer exist by September. By the time you've gone through procurement, contract, and deployment, the capability you specified in Q1 may be two generations behind. You didn't plan badly. You planned on the wrong clock."
