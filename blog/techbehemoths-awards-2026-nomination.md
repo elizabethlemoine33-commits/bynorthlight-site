@@ -53,12 +53,12 @@ Northlight is in its first year. I did not expect, dream or even hope that there
 ## What are the TechBehemoths Awards?
 
 <div class="answer-block">
-<p>A yearly award from TechBehemoths, a platform for finding tech and service companies. Nobody applies and nobody pays: nominees are chosen from what their profiles show.</p>
+<p>A yearly award from TechBehemoths, a platform for finding tech and service companies. It recognizes information and technology excellence in the global B2B market. Nobody applies and nobody pays.</p>
 </div>
 
-TechBehemoths says nominees are selected from what their profiles show, including client reviews, recent projects and how buyers engage with the profile. Each company competes in its home country and in one to three service categories. The full rules are on the [TechBehemoths Awards 2026 Rules and FAQ page](https://techbehemoths.com/blog/techbehemoths-awards-2026-rules-faq){:rel="noopener"}.
+This is the sixth edition. TechBehemoths has run the awards since 2021 and gives one a year. It says the award cannot be bought: participation is free, and no plan, free or paid, buys a nomination or a win.
 
-So this nomination comes from the people behind that profile: the clients who left reviews and the buyers who took a look. Thank you.
+There is nothing to apply for. TechBehemoths says nominees are selected from what their profiles show and how buyers engage with them. Each company competes in its home country and in one to three service categories. The full rules are on the [TechBehemoths Awards 2026 Rules and FAQ page](https://techbehemoths.com/blog/techbehemoths-awards-2026-rules-faq){:rel="noopener"}.
 
 ## How big is this year's field?
 
