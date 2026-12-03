@@ -60,6 +60,16 @@ TechBehemoths says nominees are selected from what their profiles show, includin
 
 So this nomination comes from the people behind that profile: the clients who left reviews and the buyers who took a look. Thank you.
 
+## How big is this year's field?
+
+<div class="answer-block">
+<p>7,100 nominees from 78 countries, across 26 service categories. Canada has 311 of them, with nominees in every category.</p>
+</div>
+
+Those are the figures on the TechBehemoths Awards pages as of December 3, 2026. Canada's 311 nominees span all 26 service categories. That is not true of every country. The United States has 1,251 nominees across 25 categories, the United Kingdom 759 across 25, India 964 across 24, Germany 115 across 23 and France 42 across 20.
+
+I did not check all 78 countries, so I cannot tell you Canada is the only one with nominees in every category. Of the ones I did look at, it was. I think that is exciting.
+
 ## Which three categories is Northlight nominated in?
 
 <div class="answer-block">
