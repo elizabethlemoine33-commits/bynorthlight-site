@@ -66,11 +66,15 @@ So this nomination comes from the people behind that profile: the clients who le
 <p>Artificial Intelligence, AI Strategy and LLM Integration, all in Canada. TechBehemoths describes only the first.</p>
 </div>
 
-The nominee pages list 31 companies in Artificial Intelligence in Canada. AI Strategy and LLM Integration each have two, so there is one other company in each. Good for them if they win. We have already done more than I thought we would.
+The nominee pages list 31 companies in Artificial Intelligence in Canada. AI Strategy and LLM Integration each have two, so there is one other company in each.
+
+In AI Strategy, the other Canadian nominee is [Exolnet](https://techbehemoths.com/company/exolnet){:rel="noopener"}, from Montreal. Its profile says it has been a Canadian custom software company since 2007, and that its whole production team is based in Canada. In LLM Integration, it is [Ojambo Services](https://techbehemoths.com/company/ojambo-services){:rel="noopener"}, a Toronto engineering consultancy whose profile describes private LLM deployment, custom retrieval systems and air-gapped AI. Good for them if they win. We have already done more than I thought we would.
 
 AI Strategy and LLM Integration are both new categories this year. TechBehemoths says it added them, along with four others, to cover services in high demand in 2026.
 
-I would love to tell you more about what each category covers, but TechBehemoths only describes one. It describes AI services as work that uses algorithms and machine learning to simulate human intelligence, such as natural language processing, AR/VR development, data analysis and virtual assistants. It says AI is often tied to related services like data science, big data analytics and sales automation. I looked for the same kind of description for AI Strategy and LLM Integration and could not find one. Once you pick AI in the services list, it does not go any deeper. That is a shame.
+I would love to tell you more about what each category covers, but TechBehemoths only describes one. It describes AI services as work that uses algorithms and machine learning to simulate human intelligence, such as natural language processing, AR/VR development, data analysis and virtual assistants. It says AI is often tied to related services like data science, big data analytics and sales automation. I looked for the same kind of description for AI Strategy and LLM Integration and could not find one. Once you pick AI in the services list, it does not go any deeper.
+
+The category pages are lists. As of December 2026, TechBehemoths shows about 1,873 companies under AI Strategy and 2,083 under LLM Integration, and many of the ones featured describe themselves as software development firms. Nothing says what AI Strategy means. That is a shame, especially for a new category.
 
 ## How does the voting work?
 
