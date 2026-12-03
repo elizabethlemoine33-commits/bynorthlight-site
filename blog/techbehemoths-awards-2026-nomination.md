@@ -68,7 +68,7 @@ So this nomination comes from the people behind that profile: the clients who le
 
 The nominee pages list 31 companies in Artificial Intelligence in Canada. AI Strategy and LLM Integration each have two, so there is one other company in each.
 
-In AI Strategy, the other Canadian nominee is [Exolnet](https://techbehemoths.com/company/exolnet){:rel="noopener"}, from Montreal. Its profile says it has been a Canadian custom software company since 2007, and that its whole production team is based in Canada. In LLM Integration, it is [Ojambo Services](https://techbehemoths.com/company/ojambo-services){:rel="noopener"}, a Toronto engineering consultancy whose profile describes private LLM deployment, custom retrieval systems and air-gapped AI. Good for them if they win. We have already done more than I thought we would.
+In AI Strategy, the other Canadian nominee is [Exolnet](https://techbehemoths.com/company/exolnet){:rel="noopener"}, from Montreal. Its profile says it has been a Canadian custom software company since 2007, and that its whole production team is based in Canada. In LLM Integration, it is [Ojambo Services](https://techbehemoths.com/company/ojambo-services){:rel="noopener"}, a Toronto engineering consultancy whose profile describes private LLM deployment, custom retrieval systems and air-gapped AI. Congratulations to both on their nominations, and best of luck. We have already done more than I thought we would.
 
 AI Strategy and LLM Integration are both new categories this year. TechBehemoths says it added them, along with four others, to cover services in high demand in 2026.
 
@@ -92,7 +92,7 @@ Votes are only half of it. TechBehemoths says half of each result is the public 
 <p>If you would like to vote, please vote in the <a href="https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy" rel="noopener">AI Strategy</a> category.</p>
 </div>
 
-If you have worked with me, read my writing, or simply think it has earned it, I would be grateful for your vote in [AI Strategy](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy){:rel="noopener"}. Please check that the page says AI Strategy before you click Vote, then confirm it from your email. If it is not for you, there is no pressure at all.
+If you have worked with me, read my writing, or simply think it has earned it, I would be grateful for your vote. Please check that the page says AI Strategy before you click Vote, then confirm it from your email. If it is not for you, there is no pressure at all.
 
 We are also nominated in [Artificial Intelligence](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=artificial-intelligence){:rel="noopener"} and [LLM Integration](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=llm-integration){:rel="noopener"}. Those pages are there if you are curious. I am not asking for votes in them.
 
@@ -108,4 +108,4 @@ I will update this post on December 15 with how it went, whichever way it goes.
 
 If you would like to know what I mean by AI strategy for a small business, I wrote about it in [58% of Canadian Businesses Use AI. Got a Strategy?](/blog/canadian-businesses-ai-adoption-strategy) and [Your AI Strategy Is Running on the Wrong Clock](/blog/ai-strategy-wrong-clock).
 
-Thank you for reading, and for anything you decide to do with it.
+Thank you for reading, for following along, and for your support, whether or not you vote. It is because of you and people like you that Northlight Advisory Services has opportunities like this.
