@@ -69,7 +69,9 @@ TechBehemoths says it brings together more than 60,500 IT companies and agencies
 
 Those are the figures on the TechBehemoths Awards pages as of December 3, 2026. Canada's 311 nominees span all 26 service categories, and no other country does. The next closest are Australia, the United Kingdom and the United States, each with nominees in 25. The United States has 1,251 nominees, the United Kingdom 759, and Australia 225. India has 964 across 24 categories, Germany 115 across 23 and France 42 across 20.
 
-I think that is exciting.
+I think that is exciting, and not only because it includes us. It says something about the breadth of what Canadian companies offer, and about how many of them are putting their services in front of the world on a platform like TechBehemoths.
+
+Canada has real depth in technology. We have developed a lot of remarkable programs and tools here, and too often some of our best and brightest have taken that work to other countries to grow it further. Seeing this many companies nominated in this many categories shows what we can do at home.
 
 ## Which three categories is Northlight nominated in?
 
@@ -135,14 +137,12 @@ If you would rather read, these are the posts I would start with:
 ## What have I built along the way?
 
 <div class="answer-block">
-<p>Northlight OS, Northlight Vault and three MCP skills. Each one has a case study.</p>
+<p>Northlight OS and Northlight Vault. Each has a case study.</p>
 </div>
 
 [Northlight OS](/case-studies/northlight-os) is the AI-native operating system I built to run my own practice. It connects ClickUp, Gmail and Google Workspace, Slack, GitHub, Buffer, Kit, Plausible and Claude in one dashboard. I can assign a task to Claude in ClickUp and find it drafted by morning, then approve it, send it back or take it over. It has been running daily since May 2026, and it is the closest thing I have to LLM Integration.
 
 [Northlight Vault](/vault) is a free Windows app for browsing Google Drive, OneDrive and Dropbox in one place. It is read-only by design, so it never moves, edits or deletes a file, and nothing passes through a Northlight server. You can [download it for free](/vault), and the [case study](/case-studies/northlight-vault) explains how and why it was built.
-
-I also built three MCP skills for my own work and listed them on MCP Market in July 2026. The [case study](/case-studies/northlight-skills-market) covers what they do and what I learned. I am proud of all three.
 
 ## What does working together look like?
 
