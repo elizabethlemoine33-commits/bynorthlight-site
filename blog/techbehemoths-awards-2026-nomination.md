@@ -11,7 +11,7 @@ published_time: "2026-12-03T00:00:00.000Z"
 permalink: /blog/techbehemoths-awards-2026-nomination
 source_label: "Blog · Essay"
 source_class: source-essay
-read_time: 3
+read_time: 6
 tags:
   - "AI strategy"
   - "Canadian business"
@@ -21,7 +21,7 @@ related_reading:
     url: /blog/canadian-businesses-ai-adoption-strategy
   - title: "Your AI Strategy Is Running on the Wrong Clock"
     url: /blog/ai-strategy-wrong-clock
-  - title: "How to Choose an AI Advisor Who Won't Waste Your Time"
+  - title: "How to Choose an AI Advisor for Your Canadian Business"
     url: /blog/how-to-choose-ai-advisor-consultant
 faq:
   - q: "Who can vote for Northlight in the TechBehemoths Awards 2026?"
@@ -32,8 +32,8 @@ faq:
     a: "Not on votes alone. TechBehemoths says half of each result is the public vote and half is the company's EXO Score at the close of voting. The EXO Score is calculated from 21 metrics, and votes cannot move it."
   - q: "When does voting close, and when are the winners announced?"
     a: "Voting closes on December 13, 2026, and winners are announced on December 15, 2026. Elizabeth will update this post with the result."
-  - q: "Can a company pay for a nomination or a win?"
-    a: "No, according to TechBehemoths. It says participation is free and no plan, free or paid, buys a nomination or an award. Paid votes, bots, fake accounts and spamming people for votes can get a company disqualified."
+  - q: "What does working with Northlight on AI strategy look like?"
+    a: "It starts with a free 30-minute Coffee Chat. If it feels like a fit, a second, longer conversation leads to a plan you and Elizabeth agree on before any work begins. Work then runs either as On-Call Advisory, up to 5 hours a month of one-to-one access, or as Embedded Advisory, about 20 hours a month inside your company."
 ---
 
 <div class="at-a-glance" role="note">
@@ -43,6 +43,7 @@ faq:
     <li>Half of each result is the public vote and half is the EXO Score, which votes cannot move.</li>
     <li>If you would like to vote, please vote in the AI Strategy category. A vote counts once you confirm it from the email you receive.</li>
     <li>Voting closes December 13 and winners are announced December 15. I will update this post with the result.</li>
+    <li>Seven free AI checklists and templates, a set of AI strategy posts, and a free 30-minute Coffee Chat are linked below.</li>
   </ul>
 </div>
 
@@ -96,13 +97,70 @@ Per TechBehemoths' rules, you do not need an account. You open the vote page, ch
 
 Votes are only half of it. TechBehemoths says half of each result is the public vote and half is the company's EXO Score, which is calculated from 21 metrics and cannot be moved by votes. A vote is a kind word. It is not the whole decision, and I am glad of that.
 
+## What does AI strategy work look like at Northlight?
+
+<div class="answer-block">
+<p>I work with the founders and CEOs of small Canadian organisations on AI adoption and governance, alongside strategy and operations. What I build along the way is free to use.</p>
+</div>
+
+I work inside the business, with the people running it. The AI part of that work sits under adoption and governance, with Canadian privacy rules, including [PIPEDA](https://www.priv.gc.ca/){:rel="noopener"}, in the picture from the start. I also try to make the first step easy: you can start thinking about it on your own, with nothing to sign up for, and reach out when you are ready.
+
+## What free AI resources can you use right now?
+
+<div class="answer-block">
+<p>Seven checklists and templates, plus a set of posts on AI strategy. They are free to use, and no email is required.</p>
+</div>
+
+They are all on the [free tools and templates page](/resources). Start with whichever matches the question you are asking.
+
+- [AI Readiness Checklist](/blog/ai-adoption-checklist-printable): seven steps to take before adopting AI, from defining the problem to preparing your team.
+- [Is Your AI Context-Ready?](/blog/ai-context-ready-checklist-printable): a five-layer self-assessment to find where your AI is working blind.
+- [Shadow AI Governance Checklist](/blog/shadow-ai-governance-checklist-printable): a four-question audit for unsanctioned AI use, which you can run in an afternoon before writing any policy.
+- [AI Agent Deployment Go/No-Go](/blog/ai-agent-deployment-checklist-printable): a pre-deployment checklist covering identity, permissions, containment, auditability and operational readiness.
+- [AI Stack Security Checklist](/blog/ai-stack-security-checklist-printable): three parts, for new AI tool connections, quarterly reviews and team onboarding.
+- [AI Acceptable Use Policy Template](/blog/ai-policy-template-printable): a fill-in-the-blank policy for approved tools, data handling and output review.
+- A six-step [AI compliance checklist](/blog/pipeda-ai-compliance-checklist-printable) for businesses using AI tools under [PIPEDA](https://www.priv.gc.ca/){:rel="noopener"}: consent, data location, vendor accountability, individual rights and breach response.
+
+If you would rather read, these are the posts I would start with:
+
+- [58% of Canadian Businesses Use AI. Got a Strategy?](/blog/canadian-businesses-ai-adoption-strategy)
+- [Your AI Strategy Is Running on the Wrong Clock](/blog/ai-strategy-wrong-clock)
+- [Canada's AI Strategy: What It Means for Canadian Small Business (2026)](/blog/canada-ai-strategy-small-business)
+- [How to Choose an AI Advisor for Your Canadian Business](/blog/how-to-choose-ai-advisor-consultant)
+- [The Real ROI of AI for Canadian SMBs (It's Not Hours Saved)](/blog/ai-roi-canadian-smb)
+- [How to Know If Your AI Tools Are Actually Working](/blog/measure-ai-tool-effectiveness)
+- [Shadow AI Is the New Shadow IT](/blog/shadow-ai-is-the-new-shadow-it)
+- [What Belongs in an AI Risk Register?](/blog/ai-risk-register-canadian-small-business)
+
+## What have I built along the way?
+
+<div class="answer-block">
+<p>Northlight OS, Northlight Vault and three MCP skills. Each one has a case study.</p>
+</div>
+
+[Northlight OS](/case-studies/northlight-os) is the AI-native operating system I built to run my own practice. It connects ClickUp, Gmail and Google Workspace, Slack, GitHub, Buffer, Kit, Plausible and Claude in one dashboard. I can assign a task to Claude in ClickUp and find it drafted by morning, then approve it, send it back or take it over. It has been running daily since May 2026, and it is the closest thing I have to LLM Integration.
+
+[Northlight Vault](/vault) is a free Windows app for browsing Google Drive, OneDrive and Dropbox in one place. It is read-only by design, so it never moves, edits or deletes a file, and nothing passes through a Northlight server. You can [download it for free](/vault), and the [case study](/case-studies/northlight-vault) explains how and why it was built.
+
+I also built three MCP skills for my own work and listed them on MCP Market in July 2026. The [case study](/case-studies/northlight-skills-market) covers what they do and what I learned. I am proud of all three.
+
+## What does working together look like?
+
+<div class="answer-block">
+<p>It starts with a free 30-minute Coffee Chat. From there we agree on a plan, and then on how much time the work needs.</p>
+</div>
+
+The [Coffee Chat](/coffee) goes where you need it to. You bring what is actually stuck, and we talk about why. If it feels like a fit, a second, longer conversation leads to a plan we both agree on, and nothing starts until you are satisfied.
+
+Then the work begins in one of two ways. On-Call Advisory is up to 5 hours a month of one-to-one access, for the decisions you want a second opinion on. Embedded Advisory is about 20 hours a month inside your company, with a monthly status update. Both are delivered remotely, and the details are on the [services page](/services).
+
 ## Which vote am I asking for?
 
 <div class="answer-block">
 <p>If you would like to vote, please vote in the <a href="https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy" rel="noopener">AI Strategy</a> category.</p>
 </div>
 
-If you have worked with me, read my writing, or simply think it has earned it, I would be grateful for your vote. Please check that the page says AI Strategy before you click Vote, then confirm it from your email. If it is not for you, there is no pressure at all.
+AI Strategy is the work I do with clients, and the resources above are that work in the open. I would rather show you than tell you we deserve it. If you have worked with me, read my writing, or simply think it has earned it, I would be grateful for your vote. Please check that the page says AI Strategy before you click Vote, then confirm it from your email. If it is not for you, there is no pressure at all.
 
 We are also nominated in [Artificial Intelligence](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=artificial-intelligence){:rel="noopener"} and [LLM Integration](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=llm-integration){:rel="noopener"}. Those pages are there if you are curious. I am not asking for votes in them.
 
@@ -115,7 +173,5 @@ I am not offering anything in return for a vote, and no one should. TechBehemoth
 </div>
 
 I will update this post on December 15 with how it went, whichever way it goes.
-
-If you would like to know what I mean by AI strategy for a small business, I wrote about it in [58% of Canadian Businesses Use AI. Got a Strategy?](/blog/canadian-businesses-ai-adoption-strategy) and [Your AI Strategy Is Running on the Wrong Clock](/blog/ai-strategy-wrong-clock).
 
 Thank you for reading, for following along, and for your support, whether or not you vote. It is because of you and people like you that Northlight Advisory Services has opportunities like this.
