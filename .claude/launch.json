@@ -6,6 +6,12 @@
       "runtimeExecutable": "npx",
       "runtimeArgs": ["serve", "-l", "5050", "."],
       "port": 5050
+    },
+    {
+      "name": "jekyll-built-site",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-l", "5051", "_site"],
+      "port": 5051
     }
   ]
 }
