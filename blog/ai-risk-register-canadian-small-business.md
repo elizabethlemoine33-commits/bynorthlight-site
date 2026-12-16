@@ -23,7 +23,7 @@ related_reading:
     url: /blog/ai-policy-template-canadian-small-business
   - title: "Implementing AI Without Breaking Canadian Privacy Law: A PIPEDA Guide"
     url: /blog/pipeda-privacy-first-ai-canada
-  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+  - title: "Winner in Three Categories: TechBehemoths Awards 2026"
     url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What is an AI risk register?"

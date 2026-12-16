@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "Nominated in Three Categories: TechBehemoths Awards 2026"
-seo_title: "TechBehemoths Awards 2026 Nomination"
-description: "Northlight Advisory Services was nominated in three TechBehemoths Awards 2026 categories, and won all three. Here is the result and how voting worked."
-og_title: "Nominated in Three Categories: TechBehemoths Awards 2026"
-og_description: "Northlight Advisory Services was nominated in three TechBehemoths Awards 2026 categories, and won all three. Here is the result and how voting worked."
+title: "Winner in Three Categories: TechBehemoths Awards 2026"
+seo_title: "TechBehemoths Awards 2026 Winner"
+description: "Northlight Advisory Services won all three TechBehemoths Awards 2026 categories it was nominated in. Here is the result and how voting worked."
+og_title: "Winner in Three Categories: TechBehemoths Awards 2026"
+og_description: "Northlight Advisory Services won all three TechBehemoths Awards 2026 categories it was nominated in. Here is the result and how voting worked."
 date: 2026-12-03
-date_modified: "2026-12-15"
+date_modified: "2026-12-16"
 published_time: "2026-12-03T00:00:00.000Z"
 permalink: /blog/techbehemoths-awards-2026-nomination
 source_label: "Blog · Essay"
@@ -39,7 +39,7 @@ faq:
 <div class="at-a-glance" role="note">
   <h2>At a Glance</h2>
   <ul>
-    <li>Northlight Advisory Services was nominated in Canada in three TechBehemoths Awards 2026 categories: Artificial Intelligence, AI Strategy and LLM Integration, and won all three.</li>
+    <li>Northlight Advisory Services won all three TechBehemoths Awards 2026 categories it was nominated in, in Canada: Artificial Intelligence, AI Strategy and LLM Integration.</li>
     <li>Half of each result was the public vote and half was the EXO Score, which votes could not move.</li>
     <li>Thank you to everyone who voted in the AI Strategy category. Voting is now closed.</li>
     <li>Winners were announced December 15. Northlight was the sole winner in Canada for AI Strategy and for LLM Integration, and one of five winners in Artificial Intelligence.</li>
