@@ -2,11 +2,11 @@
 layout: post
 title: "Nominated in Three Categories: TechBehemoths Awards 2026"
 seo_title: "TechBehemoths Awards 2026 Nomination"
-description: "Northlight Advisory Services is nominated in three TechBehemoths Awards 2026 categories. How voting works, what counts, and how to vote if you'd like to."
+description: "Northlight Advisory Services was nominated in three TechBehemoths Awards 2026 categories, and won all three. Here is the result and how voting worked."
 og_title: "Nominated in Three Categories: TechBehemoths Awards 2026"
-og_description: "Northlight Advisory Services is nominated in three TechBehemoths Awards 2026 categories. How voting works, what counts, and how to vote if you'd like to."
+og_description: "Northlight Advisory Services was nominated in three TechBehemoths Awards 2026 categories, and won all three. Here is the result and how voting worked."
 date: 2026-12-03
-date_modified: "2026-12-03"
+date_modified: "2026-12-15"
 published_time: "2026-12-03T00:00:00.000Z"
 permalink: /blog/techbehemoths-awards-2026-nomination
 source_label: "Blog · Essay"
@@ -26,12 +26,12 @@ related_reading:
 faq:
   - q: "Who can vote for Northlight in the TechBehemoths Awards 2026?"
     a: "Anyone. According to TechBehemoths' rules, you do not need to be registered on the platform, and you can vote from any country. A vote counts only once it is confirmed from the email you receive."
-  - q: "Which category is Elizabeth asking people to vote in?"
-    a: "AI Strategy. Northlight is also nominated in Artificial Intelligence and LLM Integration, and those pages are linked in the post for anyone curious. There is no ask for them."
+  - q: "Which category was Elizabeth asking people to vote in?"
+    a: "AI Strategy. Northlight was also nominated in Artificial Intelligence and LLM Integration, and won all three categories."
   - q: "Does the company with the most votes win?"
     a: "Not on votes alone. TechBehemoths says half of each result is the public vote and half is the company's EXO Score at the close of voting. The EXO Score is calculated from 21 metrics, and votes cannot move it."
-  - q: "When does voting close, and when are the winners announced?"
-    a: "Voting closes on December 13, 2026, and winners are announced on December 15, 2026. Elizabeth will update this post with the result."
+  - q: "When did voting close, and when were the winners announced?"
+    a: "Voting closed on December 13, 2026, and winners were announced on December 15, 2026. Northlight won all three categories: Artificial Intelligence, AI Strategy and LLM Integration."
   - q: "What does working with Northlight on AI strategy look like?"
     a: "It starts with a free 30-minute Coffee Chat. If it feels like a fit, a second, longer conversation leads to a plan you and Elizabeth agree on before any work begins. Work then runs either as On-Call Advisory, up to 5 hours a month of one-to-one access, or as Embedded Advisory, about 20 hours a month inside your company."
 ---
@@ -39,10 +39,10 @@ faq:
 <div class="at-a-glance" role="note">
   <h2>At a Glance</h2>
   <ul>
-    <li>Northlight Advisory Services is nominated in Canada in three TechBehemoths Awards 2026 categories: Artificial Intelligence, AI Strategy and LLM Integration.</li>
-    <li>Half of each result is the public vote and half is the EXO Score, which votes cannot move.</li>
-    <li>If you would like to vote, please vote in the AI Strategy category. A vote counts once you confirm it from the email you receive.</li>
-    <li>Voting closes December 13 and winners are announced December 15. I will update this post with the result.</li>
+    <li>Northlight Advisory Services was nominated in Canada in three TechBehemoths Awards 2026 categories: Artificial Intelligence, AI Strategy and LLM Integration, and won all three.</li>
+    <li>Half of each result was the public vote and half was the EXO Score, which votes could not move.</li>
+    <li>Thank you to everyone who voted in the AI Strategy category. Voting is now closed.</li>
+    <li>Winners were announced December 15. Northlight was the sole winner in Canada for AI Strategy and for LLM Integration, and one of five winners in Artificial Intelligence.</li>
     <li>Seven free AI checklists and templates, a set of AI strategy posts, and a free 30-minute Coffee Chat are linked below.</li>
   </ul>
 </div>
@@ -154,24 +154,49 @@ The [Coffee Chat](/coffee) goes where you need it to. You bring what is actually
 
 Then the work begins in one of two ways. On-Call Advisory is up to 5 hours a month of one-to-one access, for the decisions you want a second opinion on. Embedded Advisory is about 20 hours a month inside your company, with a monthly status update. Both are delivered remotely, and the details are on the [services page](/services).
 
-## Which vote am I asking for?
+## Which vote was I asking for?
 
 <div class="answer-block">
-<p>If you would like to vote, please vote in the <a href="https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=ai-strategy" rel="noopener">AI Strategy</a> category.</p>
+<p>I asked for your vote in the AI Strategy category. Voting has now closed.</p>
 </div>
 
-AI Strategy is the work I do with clients, and the resources above are that work in the open. I would rather show you than tell you we deserve it. If you have worked with me, read my writing, or simply think it has earned it, I would be grateful for your vote. Please check that the page says AI Strategy before you click Vote, then confirm it from your email. If it is not for you, there is no pressure at all.
+AI Strategy is the work I do with clients, and the resources above are that work in the open. I wanted to show you rather than tell you we deserved it. If you voted, whether because you have worked with me, read my writing, or simply thought it had earned it, thank you.
 
-We are also nominated in [Artificial Intelligence](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=artificial-intelligence){:rel="noopener"} and [LLM Integration](https://techbehemoths.com/awards-2026/vote/northlight-advisory-services?service=llm-integration){:rel="noopener"}. Those pages are there if you are curious. I am not asking for votes in them.
+We were also nominated in Artificial Intelligence and LLM Integration. I did not ask for votes in those two, and the result for all three categories is below.
 
-I am not offering anything in return for a vote, and no one should. TechBehemoths disqualifies companies for paid votes, bots, fake accounts and spamming people for votes. I am only asking here and on LinkedIn.
+I did not offer anything in return for a vote, and no one should. TechBehemoths disqualifies companies for paid votes, bots, fake accounts and spamming people for votes. I only asked here and on LinkedIn.
+
+## What was the result?
+
+<div class="answer-block">
+<p>A win in all three categories: Artificial Intelligence, AI Strategy and LLM Integration.</p>
+</div>
+
+Winners were announced on December 15, 2026. Northlight was the only nominee named a winner in AI Strategy and in LLM Integration. In Artificial Intelligence, five Canadian companies were named winners, and Northlight was one of them.
+
+I am honoured, grateful, and still a little surprised. Being nominated once felt like more than enough. Winning in all three is not something I expected to be writing about this year.
+
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:28px 0">
+<figure style="margin:0;flex:1 1 220px;max-width:260px">
+<img src="/assets/blog/techbehemoths-winner-artificial-intelligence-2026.png" alt="TechBehemoths 2026 Winner badge for Artificial Intelligence, Canada" style="width:100%;height:auto;border-radius:10px" loading="lazy" width="1230" height="870">
+<figcaption style="font-size:13px;margin-top:6px;text-align:center">Artificial Intelligence</figcaption>
+</figure>
+<figure style="margin:0;flex:1 1 220px;max-width:260px">
+<img src="/assets/blog/techbehemoths-winner-ai-strategy-2026.png" alt="TechBehemoths 2026 Winner badge for AI Strategy, Canada" style="width:100%;height:auto;border-radius:10px" loading="lazy" width="1230" height="870">
+<figcaption style="font-size:13px;margin-top:6px;text-align:center">AI Strategy</figcaption>
+</figure>
+<figure style="margin:0;flex:1 1 220px;max-width:260px">
+<img src="/assets/blog/techbehemoths-winner-llm-integration-2026.png" alt="TechBehemoths 2026 Winner badge for LLM Integration, Canada" style="width:100%;height:auto;border-radius:10px" loading="lazy" width="1230" height="870">
+<figcaption style="font-size:13px;margin-top:6px;text-align:center">LLM Integration</figcaption>
+</figure>
+</div>
+
+You can [verify this award](https://techbehemoths.com/awards-2026/certificates/01a27b34-7c86-72bc-8e0f-120016c29e3b){:rel="noopener"} directly on TechBehemoths.
 
 ## When will we know the result?
 
 <div class="answer-block">
-<p>Voting closes December 13 and winners are announced December 15.</p>
+<p>We know now. Winners were announced December 15, 2026, and the result is above.</p>
 </div>
 
-I will update this post on December 15 with how it went, whichever way it goes.
-
-Thank you for reading, for following along, and for your support, whether or not you vote. It is because of you and people like you that Northlight Advisory Services has opportunities like this.
+Thank you for reading, for following along, and for your support, whether or not you voted. It is because of you and people like you that Northlight Advisory Services has opportunities like this.
