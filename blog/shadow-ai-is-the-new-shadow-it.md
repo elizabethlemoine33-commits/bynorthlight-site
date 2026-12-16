@@ -29,7 +29,7 @@ related_reading:
     url: /blog/your-agents-need-a-chain-of-command
   - title: "Your AI Isn't Underperforming. It's Working Blind."
     url: /blog/ai-isnt-underperforming-working-blind
-  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+  - title: "Winner in Three Categories: TechBehemoths Awards 2026"
     url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What does shadow AI actually look like in a small business?"

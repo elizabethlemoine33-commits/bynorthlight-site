@@ -29,7 +29,7 @@ related_reading:
     url: /blog/best-ai-tools-canadian-small-businesses-2026
   - title: "Shadow AI Is the New Shadow IT — What Leaders Need to Know"
     url: /blog/shadow-ai-is-the-new-shadow-it
-  - title: "Nominated in Three Categories: TechBehemoths Awards 2026"
+  - title: "Winner in Three Categories: TechBehemoths Awards 2026"
     url: /blog/techbehemoths-awards-2026-nomination
 faq:
   - q: "What's the biggest mistake Canadian businesses make when adopting AI?"
