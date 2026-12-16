@@ -176,6 +176,23 @@ Winners were announced on December 15, 2026. Northlight was the only nominee nam
 
 I am honoured, grateful, and still a little surprised. Being nominated once felt like more than enough. Winning in all three is not something I expected to be writing about this year.
 
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:28px 0">
+<figure style="margin:0;flex:1 1 220px;max-width:260px">
+<img src="/assets/blog/techbehemoths-winner-artificial-intelligence-2026.png" alt="TechBehemoths 2026 Winner badge for Artificial Intelligence, Canada" style="width:100%;height:auto;border-radius:10px" loading="lazy" width="1230" height="870">
+<figcaption style="font-size:13px;margin-top:6px;text-align:center">Artificial Intelligence</figcaption>
+</figure>
+<figure style="margin:0;flex:1 1 220px;max-width:260px">
+<img src="/assets/blog/techbehemoths-winner-ai-strategy-2026.png" alt="TechBehemoths 2026 Winner badge for AI Strategy, Canada" style="width:100%;height:auto;border-radius:10px" loading="lazy" width="1230" height="870">
+<figcaption style="font-size:13px;margin-top:6px;text-align:center">AI Strategy</figcaption>
+</figure>
+<figure style="margin:0;flex:1 1 220px;max-width:260px">
+<img src="/assets/blog/techbehemoths-winner-llm-integration-2026.png" alt="TechBehemoths 2026 Winner badge for LLM Integration, Canada" style="width:100%;height:auto;border-radius:10px" loading="lazy" width="1230" height="870">
+<figcaption style="font-size:13px;margin-top:6px;text-align:center">LLM Integration</figcaption>
+</figure>
+</div>
+
+You can [verify this award](https://techbehemoths.com/awards-2026/certificates/01a27b34-7c86-72bc-8e0f-120016c29e3b){:rel="noopener"} directly on TechBehemoths.
+
 ## When will we know the result?
 
 <div class="answer-block">
