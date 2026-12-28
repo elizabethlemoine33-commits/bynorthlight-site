@@ -5,9 +5,9 @@ seo_title: "OKR or Rock? What Eight Q4 Goals Taught Me"
 description: "I set eight Q4 goals as OKRs: four hit, two close, two at zero. How to tell a Rock from an OKR, and why 70 percent is not always a pass."
 og_title: "OKR or Rock? What My Eight Q4 Goals Taught Me"
 og_description: "I set eight Q4 goals as OKRs: four hit, two close, two at zero. How to tell a Rock from an OKR, and why 70 percent is not always a pass."
-date: 2027-01-05
-date_modified: "2027-01-05"
-published_time: "2027-01-05T00:00:00.000Z"
+date: 2027-01-04
+date_modified: "2027-01-04"
+published_time: "2027-01-04T00:00:00.000Z"
 permalink: /blog/okr-or-rock-eight-q4-goals
 source_label: "Blog · Essay"
 source_class: source-essay
