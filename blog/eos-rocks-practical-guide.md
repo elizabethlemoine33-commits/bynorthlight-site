@@ -6,7 +6,7 @@ seo_title: "EOS Rocks: Definition, Examples & How to Write One"
 og_title: "EOS Rocks: A Practical Guide for Small Business Operators | Northlight Advisory Services"
 og_description: "EOS Rocks are a deceptively simple tool for quarterly execution discipline. Here's what they are, how they work, how to pick them well, and the failure patterns that catch most teams by surprise."
 date: 2026-08-10
-date_modified: "2026-10-06"
+date_modified: "2026-12-30"
 published_time: "2026-08-10T00:00:00.000Z"
 permalink: /blog/eos-rocks-practical-guide
 source_label: "Blog · Guide"
@@ -34,7 +34,7 @@ faq:
   - q: "What makes a good Rock?"
     a: "A well-written Rock is specific, completable within 90 days, binary (you can answer 'done' or 'not done' without debate at the end of the quarter), and important enough that it would be genuinely disappointing not to finish it. A vague Rock — 'improve client experience' — is an aspiration, not a Rock. Write the done state alongside the Rock itself, before the quarter begins."
   - q: "What is the 80% Rock completion rule?"
-    a: "In EOS, completing 80% of your Rocks each quarter is considered healthy. Not 100% — that would mean your Rocks weren't ambitious enough to require real prioritisation. And not below 80% consistently — that signals a problem with how Rocks are being selected, sized, or protected from business-as-usual. The 80% target is honest about the reality of running a business: a system that demands 100% completion will teach your team to sandbag."
+    a: "EOS Worldwide says it strives for at least 80% of Rocks complete each quarter (see its post, 4 Tips to Get Your Rocks Above 80%). Treat 80% as a floor, not a target to stop at. If your team is consistently below it, look at how Rocks are being selected, sized, and protected from business-as-usual. In my experience, a team that is always at 100% is worth a second look: the Rocks may be too easy, or off-track status may not be getting reported."
   - q: "What is an L10 meeting?"
     a: "An L10 (Level 10) meeting is the weekly 90-minute leadership meeting at the core of the EOS operating system. It follows a fixed agenda: Segue (5 minutes), Scorecard Review (5 minutes), Rock Review (5 minutes), Headlines (5 minutes), To-Do Review (5 minutes), Issues — the IDS segment (60 minutes), and Conclude (5 minutes). Rock Review happens early and deliberately. Each Rock owner gives a one-word or one-sentence status: on track or off track. That's it — anything off track goes on the Issues list for the IDS segment."
   - q: "How is a Rock different from a goal?"
@@ -141,20 +141,20 @@ Rocks that are never mentioned in a weekly meeting are Rocks that die quietly by
 ## The 80% Target
 
 <div class="answer-block">
-<p>In EOS, the target is to complete 80% of your Rocks in a quarter. A Rock set so that 100% completion is guaranteed is not ambitious enough, and a system that demands 100% teaches people to sandbag. Consistently at 100% suggests Rocks are too easy or off-track status is being underreported. Consistently below 80% suggests Rocks are too ambitious, too numerous, crowded out by business as usual, or lacking accountability.</p>
+<p>EOS guidance is to strive for at least 80% of Rocks complete each quarter. Treat that as a floor. Consistently below 80% suggests Rocks are too ambitious, too numerous, crowded out by business as usual, or lacking accountability. Consistently at 100% is worth a second look: in my experience, the Rocks may be too easy, or off-track status may be underreported.</p>
 </div>
 
-In EOS, Wickman's target is completing 80% of your Rocks in a given quarter — a number he set deliberately to reflect how businesses actually work, not as a consolation prize for missed goals.
+EOS Worldwide says that "in EOS, we always strive for team-wide 80+% rock completion" ([EOS Worldwide](https://implementer.eosworldwide.com/implementer-post/4-tips-to-get-your-rocks-above-80/)). I could not find a study behind the number, so read it as EOS's guidance, not a research finding.
 
-That number surprises people who are accustomed to goal-setting systems that treat anything less than 100% as failure. Wickman's logic is practical: a Rock set at a level of difficulty where 100% completion is guaranteed is not ambitious enough. The value of Rocks comes partly from the discipline of protecting real priorities — and real priorities sometimes lose, especially in smaller businesses where a single unexpected client issue or hiring delay can reshape a quarter.
+In my experience, real priorities sometimes lose, especially in smaller businesses where a single unexpected client issue or hiring delay can reshape a quarter. The value of Rocks comes partly from the discipline of protecting them anyway.
 
 What your completion rate tells you:
 
-- **Consistently at 100%:** Your Rocks aren't challenging enough, or the team is underreporting off-track status in the L10.
-- **Consistently at 80–100%:** Healthy. Your team is setting Rocks well and protecting them through the quarter.
-- **Consistently below 80%:** Something is wrong. Either Rocks are being set too ambitiously, there are too many of them, business-as-usual is crowding them out, or accountability is absent.
+- **Consistently at 100%:** Worth a second look. In my experience, either the Rocks aren't challenging enough or off-track status is being underreported in the L10. EOS also publishes that 100% is achievable, so it is not a problem in itself.
+- **Consistently at 80% or more:** In line with EOS guidance. Your team is setting Rocks well and protecting them through the quarter.
+- **Consistently below 80%:** Worth investigating. Either Rocks are being set too ambitiously, there are too many of them, business-as-usual is crowding them out, or accountability is absent.
 
-A system that demands 100% will teach your team to sandbag — to set Rocks they know they'll finish, rather than Rocks that matter. The 80% target is a more honest accounting of how businesses actually work.
+One risk I watch for: if a team is punished for any miss, people start to sandbag, setting Rocks they know they'll finish rather than Rocks that matter. That is my observation, not an EOS finding.
 
 ## Why Rock Implementations Fail
 

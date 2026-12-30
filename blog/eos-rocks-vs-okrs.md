@@ -6,7 +6,7 @@ seo_title: "EOS Rocks vs. OKRs: Which Should You Use?"
 og_title: "EOS Rocks vs. OKRs: Which Goal-Setting Framework Is Right for Your Business? | Northlight Advisory Services"
 og_description: "OKRs and EOS Rocks both solve the priority problem — but they solve different versions of it. A direct comparison for Canadian small business operators."
 date: 2026-08-10
-date_modified: "2026-10-29"
+date_modified: "2026-12-30"
 published_time: "2026-08-10T00:00:00.000Z"
 permalink: /blog/eos-rocks-vs-okrs
 source_label: "Blog · Guide"
@@ -50,12 +50,12 @@ OKRs and EOS Rocks solve different problems. OKRs are designed to answer *what d
 ## What Each Framework Is — in Brief
 
 <div class="answer-block">
-<p>EOS Rocks and OKRs answer different questions. Rocks are 90-day, done-or-not-done commitments — three to seven per person or team, each with one owner — built to make sure you finish your most important work; a healthy quarter is about 80% of Rocks complete. OKRs pair a qualitative Objective with 2–5 measurable Key Results scored from 0 to 1.0, built to define what success looks like and whether you are reaching far enough. If your problem is finishing what you have already identified, start with Rocks. If it is defining and measuring the outcomes, start with OKRs.</p>
+<p>EOS Rocks and OKRs answer different questions. Rocks are 90-day, done-or-not-done commitments — three to seven per person or team, each with one owner — built to make sure you finish your most important work; EOS Worldwide says it strives for at least 80% of Rocks complete each quarter. OKRs pair a qualitative Objective with 2–5 measurable Key Results scored from 0 to 1.0, built to define what success looks like and whether you are reaching far enough. If your problem is finishing what you have already identified, start with Rocks. If it is defining and measuring the outcomes, start with OKRs.</p>
 </div>
 
 If you've read [OKRs for Canadian Small Businesses](/blog/okrs-for-canadian-small-businesses) and [EOS Rocks: A Practical Guide for Small Business Operators](/blog/eos-rocks-practical-guide), you already know the mechanics. The short version:
 
-**EOS Rocks** — from Gino Wickman's [*Traction*](https://www.eosworldwide.com/traction-book) (2011) — are 90-day commitments with a binary done/not-done assessment. Three to seven per person or team per quarter. Each Rock has one owner and a clear done definition written in advance. Progress is reviewed weekly in the L10 meeting: on track or off track, nothing more. Healthy completion is 80% — not 100%, which would mean the Rocks weren't ambitious enough.
+**EOS Rocks** — from Gino Wickman's [*Traction*](https://www.eosworldwide.com/traction-book) (2011) — are 90-day commitments with a binary done/not-done assessment. Three to seven per person or team per quarter. Each Rock has one owner and a clear done definition written in advance. Progress is reviewed weekly in the L10 meeting: on track or off track, nothing more. EOS guidance is to strive for at least 80% of Rocks complete each quarter ([EOS Worldwide](https://implementer.eosworldwide.com/implementer-post/4-tips-to-get-your-rocks-above-80/)). Treat that as a floor, not a ceiling. EOS does not say 100% is a warning sign, and it has published that 100% is possible.
 
 **OKRs** — developed at Intel in the 1970s, popularised by John Doerr's [*Measure What Matters*](https://www.whatmatters.com/) (2018) — pair a qualitative Objective with 2–5 measurable Key Results, scored from 0 to 1.0 at end of cycle. Three types: committed (must reach 100%), aspirational (70% is a win), and learning (success is a clear decision, not a score). The framework forces you to define measurable outcomes rather than just completing activities.
 
@@ -67,7 +67,7 @@ If you've read [OKRs for Canadian Small Businesses](/blog/okrs-for-canadian-smal
 | **Assessment** | Binary — done or not done | Scored 0–1.0 per Key Result |
 | **Sub-measures** | None — the Rock is the commitment | 2–5 Key Results per Objective |
 | **Types** | All Rocks are equal | Committed / Aspirational / Learning |
-| **Healthy completion** | 80% of Rocks per quarter | 100% committed; ~70% aspirational |
+| **Completion benchmark** | At least 80% of Rocks per quarter (EOS guidance) | 100% committed; ~70% aspirational |
 | **Weekly review** | On track or off track in L10 (5 minutes) | Brief progress check-in |
 | **Parking lot** | Explicit in EOS methodology | Not formalised |
 | **Comes with** | Full operating system — L10, scorecard, accountability chart | Standalone framework |
