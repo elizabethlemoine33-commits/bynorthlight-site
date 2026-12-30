@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "Implementing AI Without Breaking Canadian Privacy Law: A PIPEDA Guide for Business Owners"
+title: "Implementing AI Without Breaking Canadian Privacy Law"
 description: "What Canadian businesses need to know about PIPEDA, Quebec's Law 25, and data residency before deploying AI — with a practical compliance checklist."
 og_title: "Implementing AI Without Breaking Canadian Privacy Law: A PIPEDA Guide for Business Owners"
 og_description: "What Canadian businesses need to know about PIPEDA, Quebec's Law 25, and data residency before deploying AI — with a practical compliance checklist."
 date: 2026-07-11
-date_modified: "2026-07-11"
+date_modified: "2026-12-30"
 published_time: "2026-07-11T00:00:00.000Z"
 permalink: /blog/pipeda-privacy-first-ai-canada
 source_label: "Blog · Guide"
@@ -31,22 +31,22 @@ faq:
   - q: "Does PIPEDA apply to AI systems in Canada?"
     a: "Yes. PIPEDA applies to any AI system that collects, uses, or discloses personal information in the course of commercial activity. If your AI system processes names, contact details, behavioural data, purchase history, employee records, or any other information about an identifiable individual, PIPEDA applies. The law does not distinguish between AI-powered and traditional data processing."
   - q: "What is the difference between PIPEDA and Quebec's Law 25?"
-    a: "PIPEDA is the federal Canadian privacy law governing private-sector organisations. Quebec's Law 25 applies specifically to organisations doing business in Quebec and is significantly stricter: it requires Privacy Impact Assessments before deploying AI that handles personal information, explicit opt-in consent for profiling, data portability rights, and breach notification to Quebec's Commission d'accès à l'information within 72 hours. Businesses operating in Quebec must comply with both."
+    a: "PIPEDA is the federal Canadian privacy law governing private-sector organisations. Quebec's Law 25 applies specifically to organisations doing business in Quebec and is significantly stricter: it requires a Privacy Impact Assessment for projects to acquire, develop or redesign an information system that involves personal information, requires people to switch on any tool that profiles or tracks them, gives people a right to data portability, requires you to tell the Commission d'accès à l'information (CAI) about any privacy incident that carries a risk of serious harm, and requires you to tell people when a decision is made about them only by automated processing. Businesses operating in Quebec must comply with both."
   - q: "Where does data go when I use AI tools like ChatGPT, Microsoft Copilot, or Google Gemini in my Canadian business?"
     a: "It depends on the tool and subscription tier. Most AI tools route data through US servers by default. Under PIPEDA, transferring personal data outside Canada requires comparable protection and customer notification. Enterprise tiers of Microsoft Azure OpenAI Service, Google Cloud, and AWS offer Canadian data residency — specifically Canada Central (Toronto) or Canada East (Quebec City). Consumer tiers do not."
   - q: "What is a Privacy Impact Assessment (PIA) and do I need one for AI in Canada?"
-    a: "A Privacy Impact Assessment (PIA) evaluates how a new system handles personal information — what it collects, why, how it's stored, who can access it, and what risks it creates. Quebec's Law 25 mandates PIAs before deploying AI that processes personal data. PIPEDA doesn't explicitly require one, but the Office of the Privacy Commissioner recommends it as best practice. In Quebec, a PIA is mandatory."
+    a: "A Privacy Impact Assessment (PIA) evaluates how a new system handles personal information — what it collects, why, how it's stored, who can access it, and what risks it creates. Quebec's Law 25 requires one for any project to acquire, develop or redesign an information system that involves personal information, which in practice covers most AI tools that handle personal data, and before personal information is disclosed outside Quebec. PIPEDA doesn't explicitly require one, but the Office of the Privacy Commissioner recommends it as best practice."
   - q: "What AI tools can Canadian businesses use safely for processing personal data?"
     a: "Tools with Canadian data residency options include Microsoft Azure OpenAI Service (Canada Central region), Google Cloud Vertex AI (Montreal region), and AWS Bedrock (Canada West). These enterprise services allow you to keep personal data within Canada's borders. Consumer AI tools (ChatGPT, Claude.ai, Gemini consumer) should not be used to process identifiable personal information about customers or employees without specific data processing agreements and explicit consent."
-  - q: "What is Bill C-36 and how does it affect Canadian businesses using AI?"
-    a: "Bill C-36 is Canada's proposed federal AI legislation, introduced in June 2026. It would establish obligations for businesses deploying high-impact AI systems — including requirements for transparency, risk assessment, and the right of individuals to an explanation when AI significantly affects them. It is not yet in force, but businesses using AI in hiring, credit decisions, customer triage, or other high-stakes contexts should begin building governance documentation now. PIPEDA and Quebec's Law 25 remain the current enforceable framework; Bill C-36 represents the next layer of federal AI-specific regulation coming."
+  - q: "What is Bill C-36 and does it affect how I use AI?"
+    a: "Bill C-36 is a federal privacy bill, the Protecting Privacy and Consumer Data Act, introduced in the House of Commons on June 15, 2026. It does not regulate AI by name, but some of its rules would reach how businesses use AI, such as the right to ask for deletion and the rules on automated decision systems. It would replace the privacy part of PIPEDA. As of December 30, 2026 it is at second reading in the House of Commons, so it is not law. PIPEDA and Quebec's Law 25 remain the laws in force today. Canada does not have a federal AI law right now: the Artificial Intelligence and Data Act was part of Bill C-27, which did not pass before Parliament's session ended in January 2025."
 ---
 
 <div class="at-a-glance">
 <h2>At a glance</h2>
 <ul>
-<li>PIPEDA applies to any AI system that processes personal information about identifiable individuals in the course of commercial activity</li>
-<li>Quebec's Law 25 is stricter than PIPEDA — Privacy Impact Assessments are mandatory before deploying AI in Quebec</li>
+<li><a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/" target="_blank" rel="noopener">PIPEDA</a> applies to any AI system that processes personal information about identifiable individuals in the course of commercial activity</li>
+<li>Quebec's <a href="https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25" target="_blank" rel="noopener">Law 25</a> is stricter than PIPEDA — a Privacy Impact Assessment is required for projects that acquire, develop or redesign information systems involving personal information</li>
 <li>Most AI tools route data through US servers by default — this creates cross-border transfer obligations under PIPEDA</li>
 <li>Consumer AI tools (ChatGPT, Gemini, Claude.ai) should not process identifiable customer or employee data without specific agreements</li>
 <li>Enterprise tiers of major platforms offer Canadian data residency — this is the cleanest path to compliance</li>
@@ -113,10 +113,10 @@ Individuals have the right to access their personal information and correct inac
 ## What is Quebec's Law 25 and how is it different from PIPEDA?
 
 <div class="answer-block">
-<p>Quebec's Law 25 applies to any organisation doing business in Quebec — including those based outside Quebec with Quebec customers or employees. It is stricter than PIPEDA: Privacy Impact Assessments are mandatory before deploying AI systems that process personal information; explicit opt-in consent is required for profiling; data portability rights apply; and breach notification to Quebec's Commission d'accès à l'information (CAI) is required within 72 hours. Businesses with Quebec operations must comply with both laws.</p>
+<p>Quebec's Law 25 applies to any organisation doing business in Quebec — including those based outside Quebec with Quebec customers or employees. It is stricter than PIPEDA in several ways: a Privacy Impact Assessment is required for projects that acquire, develop or redesign information systems involving personal information (which covers most AI rollouts); tools that can profile or track people must be switched on by the person, not on by default; data portability rights apply; and you must tell Quebec's Commission d'accès à l'information (CAI) about any privacy incident that carries a risk of serious harm. Businesses with Quebec operations must comply with both laws.</p>
 </div>
 
-Quebec's [Act respecting the protection of personal information in the private sector](https://www.cai.gouv.qc.ca/en/law-25){:target="_blank" rel="noopener"} (commonly called Law 25 or Bill 64) applies to organizations doing business in Quebec — including businesses based outside Quebec that have Quebec customers or employees. It is stricter than PIPEDA in several important ways.
+Quebec's [Act respecting the protection of personal information in the private sector](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25){:target="_blank" rel="noopener"} (commonly called Law 25 or Bill 64) applies to organizations doing business in Quebec — including businesses based outside Quebec that have Quebec customers or employees. It is stricter than PIPEDA in several important ways.
 
 <table class="law-table" aria-label="PIPEDA vs Quebec Law 25 comparison">
   <thead>
@@ -130,12 +130,12 @@ Quebec's [Act respecting the protection of personal information in the private s
     <tr>
       <td>Privacy Impact Assessment</td>
       <td>Recommended best practice</td>
-      <td>Mandatory before deploying technology that processes personal information</td>
+      <td>Required for projects to acquire, develop or redesign an information system that involves personal information, and before disclosing personal information outside Quebec</td>
     </tr>
     <tr>
       <td>Automated decision-making</td>
       <td>Right to challenge decisions made solely by automated means</td>
-      <td>Explicit right to be informed when an automated decision affects you; right to have a human review it</td>
+      <td>You must tell the person when a decision is based only on automated processing, and give them a chance to present their observations to someone who can review it</td>
     </tr>
     <tr>
       <td>Data portability</td>
@@ -145,12 +145,12 @@ Quebec's [Act respecting the protection of personal information in the private s
     <tr>
       <td>Breach notification</td>
       <td>Notify the OPC "as soon as feasible"</td>
-      <td>Notify Quebec's Commission d'accès à l'information (CAI) within 72 hours</td>
+      <td>Notify the CAI and the people affected of any incident that carries a risk of serious harm, and keep a register of incidents</td>
     </tr>
     <tr>
       <td>Profiling and targeting</td>
       <td>Consent required; opt-out acceptable in some cases</td>
-      <td>Explicit opt-in consent required for profiling for commercial purposes</td>
+      <td>Tools that can identify, locate or profile people must be switched on by the person, not on by default</td>
     </tr>
     <tr>
       <td>Privacy officer</td>
@@ -160,7 +160,7 @@ Quebec's [Act respecting the protection of personal information in the private s
   </tbody>
 </table>
 
-If you operate in Quebec — including if you have Quebec-based customers, employees, or collect data from Quebec residents — Law 25 applies to your AI implementation. A Privacy Impact Assessment before you deploy is not optional.
+If you operate in Quebec — including if you have Quebec-based customers, employees, or collect data from Quebec residents — Law 25 applies to your AI implementation. If your AI project involves a new or redesigned information system that handles personal information, a Privacy Impact Assessment is required.
 
 ## Where does your data actually go when you use AI tools?
 
@@ -194,14 +194,14 @@ If you need to keep personal data within Canada, these enterprise-tier options o
 ## What about automated decision-making under Canadian law?
 
 <div class="answer-block">
-<p>Under PIPEDA, individuals can challenge decisions made solely by automated means — even decisions made by a licensed AI model, not one you built. Under Quebec's Law 25, individuals must be informed when an automated decision is made about them and must have access to a human review process. Practically: high-stakes automated decisions (hiring, loan denials, account terminations) need a human review pathway, and you must be able to explain how the AI reached its conclusion.</p>
+<p>Under PIPEDA, individuals can challenge decisions made solely by automated means — even decisions made by a licensed AI model, not one you built. Under Quebec's Law 25, you must tell individuals when a decision about them is based only on automated processing, and give them the chance to present their observations to someone who can review that decision. Practically: high-stakes automated decisions (hiring, loan denials, account terminations) need a human review pathway, and you must be able to explain how the AI reached its conclusion.</p>
 </div>
 
 If your AI system makes or significantly influences decisions about individuals — routing a customer service ticket to "low priority," flagging a job application for rejection, setting a credit limit — Canadian privacy law has specific requirements.
 
 Under [PIPEDA](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/){:target="_blank" rel="noopener"}, individuals have the right to challenge decisions made solely by automated means. That right exists even if the decision was made by an AI model you licensed, not one you built. You are responsible for the decisions your AI makes.
 
-Under Quebec's Law 25, this goes further: individuals must be informed when an automated decision is made about them, and must have access to a human review process. This applies to any AI system that makes decisions about employees, customers, or job applicants based on personal information.
+Under Quebec's Law 25, this goes further: you must tell individuals when a decision about them is based only on automated processing, and give them the chance to present their observations to a staff member who can review it. This applies to any AI system that makes decisions about employees, customers, or job applicants based on personal information.
 
 Practically, this means:
 
@@ -279,14 +279,25 @@ Privacy-first AI doesn't mean avoiding AI — it means being deliberate about wh
 <p><strong>The competitive advantage angle:</strong> PIPEDA and Law 25 compliance is a genuine differentiator in markets where clients share sensitive information with their advisors, consultants, and service providers. The ability to say — accurately and specifically — "we handle your data this way, it stays in Canada, here's our DPA" is a trust signal that most small businesses can't match yet. It's worth building.</p>
 </div>
 
-## What is Canada's proposed AI Act (AIDA) and should you pay attention to it?
+## What happened to Canada's proposed AI Act (AIDA), and what is Bill C-36?
 
 <div class="answer-block">
-<p>Canada's Artificial Intelligence and Data Act (AIDA), introduced as part of Bill C-27, has not yet passed into law as of July 2026. When enacted, it will add requirements for high-impact AI systems: impact assessments, transparency obligations, and human oversight requirements. For now, PIPEDA and Quebec's Law 25 are the operative laws with real obligations today. Comply with those — don't wait for AIDA to force the issue.</p>
+<p>Canada does not have a federal AI law right now. The <a href="https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act" target="_blank" rel="noopener">Artificial Intelligence and Data Act</a> (AIDA) was part of <a href="https://www.parl.ca/legisinfo/en/bill/44-1/c-27" target="_blank" rel="noopener">Bill C-27</a>, and that bill did not pass before the parliamentary session ended on January 6, 2025. <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-36" target="_blank" rel="noopener">Bill C-36</a>, introduced in June 2026, is a privacy bill that does not regulate AI by name, but some of its rules would reach how businesses use AI. It is still being debated. PIPEDA and Quebec's Law 25 are the laws with real obligations today.</p>
 </div>
 
-Canada's proposed [Artificial Intelligence and Data Act (AIDA)](https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act){:target="_blank" rel="noopener"} was introduced as Part 3 of Bill C-27 and would establish a federal framework for high-impact AI systems. As of July 2026, AIDA has not been passed into law — Bill C-27 has progressed through Parliament but is not yet in force.
+AIDA was Part 3 of [Bill C-27](https://www.parl.ca/legisinfo/en/bill/44-1/c-27){:target="_blank" rel="noopener"}. The Parliament of Canada's bill page shows C-27 stopped at committee stage in the House of Commons, and its session ended on January 6, 2025. The Government of Canada's page on AIDA is now [archived](https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act){:target="_blank" rel="noopener"}, so it is a record, not a current plan.
 
-When AIDA does pass, it will add obligations for "high-impact AI systems" including: impact assessments, transparency obligations, and human oversight requirements for AI systems that make consequential decisions. The definition of "high-impact" will matter enormously for what falls under the Act.
+The bill that is moving now is [Bill C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36){:target="_blank" rel="noopener"}, the Protecting Privacy and Consumer Data Act. It was introduced on June 15, 2026, and the Parliament of Canada page shows it at second reading in the House of Commons as of December 30, 2026, so it is not law. It is a privacy bill. [The bill text](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-36/first-reading){:target="_blank" rel="noopener"} uses the words "artificial intelligence" only in the title of the minister who sponsors it, so it does not regulate AI by name. In the [second reading debate on November 30, 2026](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard){:target="_blank" rel="noopener"}, the minister, Evan Solomon, called the bill technology-neutral and principle-based, and described it as part of the first pillar, trust, of the government's AI for all strategy. That is his description, not the text of the law.
 
-For now: PIPEDA and Law 25 are the operative laws. AIDA is worth tracking, but don't let it delay PIPEDA compliance — the obligations under existing law are real today.
+Several rules in the bill text would reach how a business uses AI:
+
+- **Deletion.** Section 54 says an organization must dispose of personal information on a written request in certain cases, for example when the person has withdrawn consent or the information is no longer needed for the product or service. The minister linked this right to harmful deepfakes that use someone's likeness.
+- **Appropriate purposes.** Section 12 says an organization may collect, use, or disclose personal information only for purposes a reasonable person would consider appropriate. The minister said this would stop surveillance pricing, meaning charging a person more because of what their personal information suggests, and would not affect loyalty programs. That is his reading of the rule.
+- **Automated decision systems.** Section 63 says that if an organization used an automated decision system to make a decision about you that could have a legal or similarly significant effect, you can ask for an explanation, including the type and source of the personal information used and the main reasons for the decision. You can also make written representations to an employee who can review it. The minister gave a job, a mortgage, and an apartment as examples.
+- **Enforcement.** Section 114 sets the maximum administrative penalty for one investigation at the greater of $10 million and 3% of the organization's gross global revenue. The bill also sets fines for certain offences, on indictment, of up to the greater of $25 million and 5%. Section 132 gives individuals a right to sue for damages in some circumstances. A commission would oversee the Act.
+
+Not everyone thinks it goes far enough. Conservative MP Leslyn Lewis said in the same debate that clause 63 lets people ask questions and raise concerns, but is not a right to meaningful human review and correction. The text matches her description: it gives a right to explanation and a chance to put your case in writing to an employee who can review the decision, and it does not use the words human review. She also said the bill is silent on foreign laws such as the U.S. CLOUD Act, and that data residency is not the same as data sovereignty. Section 57 does require a privacy impact assessment before personal information is disclosed or transferred outside Canada, and I did not find a section on foreign-law access. A [Canadian law firm's explainer](https://www.blg.com/en/insights/2026/04/data-sovereignty-and-the-cloud-act-what-canadian-organizations-should-know){:target="_blank" rel="noopener"} makes a related point: storing data in Canada does not by itself prevent access under foreign laws, and who controls the data matters more than where it sits. These are her claims, not the government's position.
+
+Bills can change or stall before they pass, so check the Parliament page before you plan around it.
+
+For now: PIPEDA and Law 25 are the laws in force. Don't wait for new legislation to deal with privacy. The obligations under existing law are real today. For the written side of this, see my [AI policy template for Canadian small business](/blog/ai-policy-template-canadian-small-business), and for how unapproved tools slip in, [shadow AI and how to audit it](/blog/shadow-ai-is-the-new-shadow-it).

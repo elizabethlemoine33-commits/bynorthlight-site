@@ -6,7 +6,7 @@ description: "An AI readiness checklist for Canadian SMBs — covers problem def
 og_title: "How to Prepare Your Business for AI Adoption: A Canadian Checklist"
 og_description: "An AI readiness checklist for Canadian small and medium businesses — problem definition, data audits, compliance, pilot structure, and change management before you buy a single tool."
 date: 2026-07-29
-date_modified: "2026-07-29"
+date_modified: "2026-12-30"
 published_time: "2026-07-29T00:00:00.000Z"
 permalink: /blog/ai-adoption-checklist-canadian-businesses-2026
 redirect_from:
@@ -110,11 +110,11 @@ If the person accountable is wearing three other hats, that's normal. Just name 
 
 ## Step 4: What are your legal obligations as a Canadian business using AI?
 
-<div class="answer-block"><p>Canadian businesses are subject to <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/">PIPEDA</a> federally and, for Quebec operations, Law 25 — which is stricter. AI doesn't exempt you from these obligations. It makes them harder to meet if you don't plan for them upfront.</p></div>
+<div class="answer-block"><p>Canadian businesses are subject to <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/">PIPEDA</a> federally and, for Quebec operations, <a href="https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25" target="_blank" rel="noopener">Law 25</a> — which is stricter. AI doesn't exempt you from these obligations. It makes them harder to meet if you don't plan for them upfront.</p></div>
 
-You're subject to [PIPEDA](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/) (Personal Information Protection and Electronic Documents Act) at the federal level. If you have Quebec-based clients or employees, [Quebec Law 25](https://www.cai.gouv.qc.ca/en/law-25/) also applies — and it's stricter. Law 25 includes explicit requirements around cross-border data transfers, privacy impact assessments, and disclosure obligations that go beyond the federal baseline. If you're in healthcare, finance, or another regulated sector, add your regulator's guidance on top of both.
+You're subject to [PIPEDA](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/) (Personal Information Protection and Electronic Documents Act) at the federal level. If you have Quebec-based clients or employees, [Quebec Law 25](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25/) also applies — and it's stricter. Law 25 includes explicit requirements around cross-border data transfers, privacy impact assessments, and disclosure obligations that go beyond the federal baseline. If you're in healthcare, finance, or another regulated sector, add your regulator's guidance on top of both.
 
-The biggest compliance risk: adopting AI tools that send Canadian data to foreign servers without understanding what that triggers. Under both PIPEDA and Law 25, cross-border transfers require disclosure in your privacy policy at minimum. Under Law 25, they can require a formal privacy impact assessment before the data moves.
+The biggest compliance risk: adopting AI tools that send Canadian data to foreign servers without understanding what that triggers. Under both <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/" target="_blank" rel="noopener">PIPEDA</a> and <a href="https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25" target="_blank" rel="noopener">Law 25</a>, cross-border transfers require disclosure in your privacy policy at minimum. Under Law 25, they can require a formal privacy impact assessment before the data moves.
 
 <ul class="checklist">
 <li>Confirm what personal information you collect and process — names, emails, purchase history, health data, financial records</li>
@@ -201,7 +201,7 @@ No, but you need to know what data you have and where it lives. AI adoption fail
 
 ### What privacy laws apply to Canadian businesses using AI?
 
-At minimum, you're subject to [PIPEDA](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/) federally. If you have Quebec-based clients or employees, [Quebec Law 25](https://www.cai.gouv.qc.ca/en/law-25/) also applies — and it's stricter, with explicit requirements around cross-border data transfers and privacy impact assessments. Sector-specific regulations apply in healthcare, finance, and other regulated industries. If your AI tool sends Canadian data to foreign servers, you need to understand what that triggers legally before you sign the contract.
+At minimum, you're subject to [PIPEDA](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/) federally. If you have Quebec-based clients or employees, [Quebec Law 25](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25/) also applies — and it's stricter, with explicit requirements around cross-border data transfers and privacy impact assessments. Sector-specific regulations apply in healthcare, finance, and other regulated industries. If your AI tool sends Canadian data to foreign servers, you need to understand what that triggers legally before you sign the contract.
 
 ### Should AI decisions be made by a committee or one person?
 

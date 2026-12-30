@@ -1,11 +1,11 @@
 ---
 layout: post
 title: "Ongoing Business Advisory Support for Canadian Operators"
-description: "A practical guide for Canadian founders and operators on finding, evaluating, and working with ongoing business advisors — what it costs, how it works, and whether it's right for you."
+description: "A practical guide for Canadian founders on finding, evaluating and working with an ongoing business advisor: what it costs and how it works."
 og_title: "How to Get Ongoing Business Advisory Support as a Canadian Small Operator"
 og_description: "A practical guide for Canadian founders and operators on finding, evaluating, and working with ongoing business advisors — what to expect, what it costs, and how to get the most from it."
 date: 2026-07-09
-date_modified: "2026-10-06"
+date_modified: "2026-12-30"
 published_time: "2026-07-09T00:00:00.000Z"
 permalink: /blog/ongoing-business-advisory-canada
 source_label: "Blog · Guide"
@@ -194,12 +194,14 @@ What you should not expect: an advisor who tells you what you want to hear, one 
 ## Canadian-specific considerations
 
 <div class="answer-block">
-<p>Your advisor should know the Canadian funding landscape (BDC, CDAP, SR&amp;ED, provincial programs); PIPEDA and Quebec's Law 25 if your work touches AI or data strategy; the reality that Canadian TAM is roughly 1/10th the US for most B2B categories; and provincial labour standards, which differ significantly from US at-will norms and affect hiring, contractor structures, and restructuring decisions. An advisor fluent only in US-market dynamics misses real options.</p>
+<p>Your advisor should know the Canadian funding landscape (BDC, CDAP, SR&amp;ED, provincial programs); <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/" target="_blank" rel="noopener">PIPEDA</a> and Quebec's <a href="https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25" target="_blank" rel="noopener">Law 25</a> if your work touches AI or data strategy; the reality that Canadian TAM is roughly 1/10th the US for most B2B categories; and provincial labour standards, which differ significantly from US at-will norms and affect hiring, contractor structures, and restructuring decisions. An advisor fluent only in US-market dynamics misses real options.</p>
 </div>
 
 If you're running a business in Canada, your advisory relationship works better when your advisor understands:
 
 - **The Canadian funding landscape** — BDC, CDAP, SR&ED, provincial programs. An advisor who only knows US funding mechanisms will miss real options.
-- **Privacy obligations** — [PIPEDA](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/){:target="_blank" rel="noopener"} at the federal level, provincial equivalents like [Quebec's Law 25](https://www.cai.gouv.qc.ca/en/law-25/){:target="_blank" rel="noopener"}. If your advisor is helping you with AI adoption or data strategy, this matters significantly.
+- **Privacy obligations** — [PIPEDA](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/){:target="_blank" rel="noopener"} at the federal level, provincial equivalents like [Quebec's Law 25](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25/){:target="_blank" rel="noopener"}. If your advisor is helping you with AI adoption or data strategy, this matters significantly.
 - **The Canadian market size reality** — Canadian TAM for most B2B categories is 1/10th of the US. Strategies designed for US markets don't always translate directly. Good Canadian advisors have internalized this.
 - **Labour standards** — provincial employment standards vary and are meaningfully different from US at-will employment norms. This affects hiring, contractor relationships, and restructuring decisions.
+
+If you are weighing a specific kind of advisor, see [how to choose an AI advisor](/blog/how-to-choose-ai-advisor-consultant) and [what a fractional COO does](/blog/what-is-fractional-coo).
