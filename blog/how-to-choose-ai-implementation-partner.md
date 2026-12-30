@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "How to Choose an AI Implementation Partner: A Canadian Operator's Guide and RFP Template"
-description: "A practical guide for Canadian business owners evaluating AI implementation partners — what to ask, what to avoid, and a vendor RFP template you can use today."
+title: "How to Choose an AI Implementation Partner (RFP Template)"
+description: "A practical guide for Canadian business owners choosing an AI implementation partner: what to ask, what to avoid, and a vendor RFP template to use."
 og_title: "How to Choose an AI Implementation Partner: A Canadian Operator's Guide and RFP Template"
 og_description: "Practical evaluation criteria, red flags, and a ready-to-use RFP template for Canadian operators choosing an AI implementation partner."
 date: 2026-07-11
@@ -87,7 +87,7 @@ faq:
 <ul>
 <li>An AI implementation partner executes — they build and deploy AI in your operations, not just recommend it</li>
 <li>The biggest red flag: they lead with tools before understanding your problem</li>
-<li>Canadian compliance matters — PIPEDA and Quebec's Law 25 create requirements most US firms will miss</li>
+<li>Canadian compliance matters — <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/" target="_blank" rel="noopener">PIPEDA</a> and Quebec's <a href="https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25" target="_blank" rel="noopener">Law 25</a> create requirements most US firms will miss</li>
 <li>Five evaluation criteria: experience, methodology, Canadian regulatory knowledge, communication, cost structure</li>
 <li>Always run a paid pilot before committing to full implementation</li>
 <li>This post includes a vendor RFP template and a scoring sheet you can use immediately</li>
@@ -222,7 +222,7 @@ The [Personal Information Protection and Electronic Documents Act (PIPEDA)](http
 
 ### Quebec's Law 25 (Act 25)
 
-If you operate in Quebec or have Quebec customers, [Quebec's Law 25](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25){:target="_blank" rel="noopener"} adds additional requirements beyond PIPEDA, including Privacy Impact Assessments (PIAs) for new AI systems, stricter consent requirements, and a duty to notify the Commission d'accès à l'information about privacy incidents that carry a risk of serious harm. Most US-based AI implementation firms are not fluent in Law 25. If you're Quebec-adjacent, this matters.
+If you operate in Quebec or have Quebec customers, [Quebec's Law 25](https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25){:target="_blank" rel="noopener"} adds additional requirements beyond PIPEDA, including Privacy Impact Assessments (PIAs) for new AI systems, stricter consent requirements, and a duty to notify the Commission d'accès à l'information about privacy incidents that carry a risk of serious harm. Most US-based AI implementation firms are not fluent in Law 25. If you're Quebec-adjacent, this matters. For the detail, see my [guide to PIPEDA and AI](/blog/pipeda-privacy-first-ai-canada), and for the person on your side of the table, [how to choose an AI advisor](/blog/how-to-choose-ai-advisor-consultant).
 
 ### Data residency
 
