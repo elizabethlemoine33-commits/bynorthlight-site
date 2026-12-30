@@ -77,6 +77,14 @@ head_extra: |
     },
     {
       "@type": "Question",
+      "name": "Why does Windows or Google show a warning when I install or connect Vault?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vault is a small independent app, and neither Windows nor Google has finished reviewing a new publisher. When you install, Windows may show Windows protected your PC and name an unknown publisher, because the installer is not signed with a paid publisher certificate. Choose More info, then Run anyway. When you connect Google Drive, Google may say Google hasn't verified this app. Vault's review with Google is submitted and still in progress. Choose Advanced, then the Go to Northlight Vault link. Vault asks for read-only access, so it cannot change or delete your files."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Who made Northlight Vault?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -326,12 +334,14 @@ head_extra: |
     }
     .faq-item.open .faq-chevron { transform: rotate(180deg); }
     .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
-    .faq-item.open .faq-answer { max-height: 400px; }
+    .faq-item.open .faq-answer { max-height: 700px; }
     .faq-answer-inner {
       padding: 20px 28px 24px;
       font-size: 14px; color: var(--haze); line-height: 1.75;
       border-top: 1px solid var(--border);
     }
+    .faq-answer-inner p { margin: 0 0 12px; }
+    .faq-answer-inner p:last-child { margin-bottom: 0; }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
@@ -754,6 +764,20 @@ head_extra: |
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
             No. Northlight Vault is read-only by design. Northlight Vault can browse and open files, nothing else. This is an explicit design decision by Northlight Advisory Services — not a missing feature.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Why does Windows or Google show a warning when I install or connect Vault?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <p>Vault is a small independent app, and neither Windows nor Google has finished reviewing a new publisher. A caution screen on first use does not mean something is wrong.</p>
+            <p><strong>When you install:</strong> Windows may show &ldquo;Windows protected your PC&rdquo; and name an unknown publisher, because the installer is not signed with a paid publisher certificate. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+            <p><strong>When you connect Google Drive:</strong> Google may say &ldquo;Google hasn&rsquo;t verified this app&rdquo;. Vault&rsquo;s review with Google is submitted and still in progress. Choose <strong>Advanced</strong>, then the <strong>Go to Northlight Vault</strong> link. Vault asks for read-only access, so it cannot change or delete your files.</p>
           </div>
         </div>
       </div>
