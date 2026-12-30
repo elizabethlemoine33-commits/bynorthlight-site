@@ -6,7 +6,7 @@ description: "Canada has no AI-specific law yet. Here is how to build an AI risk
 og_title: "What Belongs in an AI Risk Register? A Starter for Canadian Small Business"
 og_description: "Canada has no AI-specific law yet. Here is how to build an AI risk register anyway, using the NIST, EU and ISO approaches and the one I keep."
 date: 2026-10-31
-date_modified: "2026-10-31"
+date_modified: "2026-12-30"
 published_time: "2026-10-31T00:00:00.000Z"
 permalink: /blog/ai-risk-register-canadian-small-business
 source_label: "Blog · Guide"
@@ -61,10 +61,10 @@ I keep one for Northlight Advisory Services. I started it on September 1, 2026. 
 ## Why keep one when no Canadian law requires it?
 
 <div class="answer-block">
-<p>Because the law that already exists still applies, and a register is how you show you know what you are using. The federal government's own page says there is currently no regulatory framework in Canada specific to AI. That does not mean AI sits outside the rules.</p>
+<p>Because the law that already exists still applies, and a register is how you show you know what you are using. Canada has no federal AI law right now, and that does not mean AI sits outside the rules.</p>
 </div>
 
-The government's page on the proposed Artificial Intelligence and Data Act [describes it as proposed](https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act){:rel="noopener"} and says "currently, there is no regulatory framework in Canada specific to AI." The page is archived, so check the current status before you rely on it (last checked October 31, 2026). In the meantime, the Office of the Privacy Commissioner and provincial commissioners [said in December 2023](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/){:rel="noopener"} that generative AI does not sit outside current legislative frameworks. They say organizations stay accountable for decisions their systems influence. That is guidance, not law.
+The Artificial Intelligence and Data Act was part of Bill C-27, and [the Parliament of Canada's bill page](https://www.parl.ca/legisinfo/en/bill/44-1/c-27){:rel="noopener"} shows that bill stopped at committee and its session ended on January 6, 2025. The government's [page on the Act](https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act){:rel="noopener"} is now archived. Bill C-36, introduced in June 2026, is [a privacy bill, not an AI bill](https://www.parl.ca/legisinfo/en/bill/45-1/c-36){:rel="noopener"}, and it was still at second reading in the House of Commons on December 30, 2026. In the meantime, the Office of the Privacy Commissioner and provincial commissioners [said in December 2023](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/){:rel="noopener"} that generative AI does not sit outside current legislative frameworks. They say organizations stay accountable for decisions their systems influence. That is guidance, not law.
 
 So until something is handed down, what I recommend is simple: know what you have, consider the risk, map it out. The first step is an inventory. I wrote about that in [shadow AI and how to audit it](/blog/shadow-ai-is-the-new-shadow-it). A register is the step after the audit.
 
