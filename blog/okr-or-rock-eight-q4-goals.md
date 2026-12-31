@@ -117,7 +117,7 @@ My website goal showed the same thing more quietly. It was a list of 24 tasks, a
 <p>Split the list into what I can do myself and what needs someone else, and mark the second group as stretch.</p>
 </div>
 
-That goal was one line: clear 24 tasks by the end of the quarter. I finished 17, and the seven left are the ones that needed those conversations.
+That goal was one line: clear 24 tasks by the end of the quarter. I finished 17, and most of the seven left are the ones that needed those conversations.
 
 I was given that list and never opened it to see what each task needed. That is on me. If I had split the 24 into the ones I could finish alone and the ones that needed someone else, and marked the second group as stretch, the goal I could control would have been achieved.
 
