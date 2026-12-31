@@ -2,9 +2,9 @@
 layout: post
 title: "OKR or Rock? What My Eight Q4 Goals Taught Me"
 seo_title: "OKR or Rock? What Eight Q4 Goals Taught Me"
-description: "I set eight Q4 goals as OKRs: four hit, two close, two at zero. How to tell a Rock from an OKR, and why 70 percent is not always a pass."
+description: "I set eight Q4 goals as OKRs: five hit, one close, two at zero. How to tell a Rock from an OKR, and why 70 percent is not always a pass."
 og_title: "OKR or Rock? What My Eight Q4 Goals Taught Me"
-og_description: "I set eight Q4 goals as OKRs: four hit, two close, two at zero. How to tell a Rock from an OKR, and why 70 percent is not always a pass."
+og_description: "I set eight Q4 goals as OKRs: five hit, one close, two at zero. How to tell a Rock from an OKR, and why 70 percent is not always a pass."
 date: 2027-01-04
 date_modified: "2027-01-04"
 published_time: "2027-01-04T00:00:00.000Z"
@@ -38,7 +38,7 @@ faq:
 <div class="at-a-glance" role="note">
   <h2>At a Glance</h2>
   <ul>
-    <li>I set eight goals in October as OKRs. Four hit, two came close, and two finished at zero.</li>
+    <li>I set eight goals in October as OKRs. Five hit, one came close, and two finished at zero.</li>
     <li>A Rock is done or not done. An OKR can be a percentage, but a committed OKR is pass or fail and only an aspirational one is expected to land near 70 percent.</li>
     <li>Averaging a stretch key result into a committed goal gave me a number that meant nothing.</li>
     <li>A goal that depends on someone else's yes is not a goal. The goal is the work that leads to the yes.</li>
@@ -46,7 +46,7 @@ faq:
   </ul>
 </div>
 
-I set eight goals in October as OKRs. Four hit, two came close, and two finished at zero. Eight was too many, and I knew it going in.
+I set eight goals in October as OKRs. Five hit, one came close, and two finished at zero. Eight was too many, and I knew it going in.
 
 The numbers were not what taught me the most. The sorting did: which of those goals were really Rocks, which were really OKRs, and which were not mine to set at all.
 
@@ -117,7 +117,7 @@ My website goal showed the same thing more quietly. It was a list of 24 tasks, a
 <p>Split the list into what I can do myself and what needs someone else, and mark the second group as stretch.</p>
 </div>
 
-That goal was one line: clear 24 tasks by the end of the quarter. I finished 16, and the eight left are the ones that needed those conversations.
+That goal was one line: clear 24 tasks by the end of the quarter. I finished 17, and the seven left are the ones that needed those conversations.
 
 I was given that list and never opened it to see what each task needed. That is on me. If I had split the 24 into the ones I could finish alone and the ones that needed someone else, and marked the second group as stretch, the goal I could control would have been achieved.
 
@@ -144,7 +144,7 @@ I learned several of these the hard way, and I appreciate that I did.
 <p>Put a weekly slot on the calendar, enter your numbers in a spreadsheet or goal tool, and ask each time whether the goal is still reasonable. Or set up a scheduled task in an AI tool that asks you the same questions every week.</p>
 </div>
 
-The goals that hit shared a pattern. They were connected marketing work, each with something I did every week and a number I looked at every week. The goals that did not had neither. One had a block on my calendar that I ignored.
+The goals that hit shared a pattern. Most were connected marketing work, and each had something I did every week and a number I looked at every week. The goals that did not had neither. One had a block on my calendar that I ignored.
 
 Working alone, nobody notices when you skip the check-in, which is why it matters more. For Q1, I am putting a Monday session on the calendar for 15 to 30 minutes. I like entering numbers on Mondays, and some of them now come in on their own, but there are still things to look at. I am also setting it up as a scheduled session, because I am good at showing up for those. A scheduled task in an AI tool works the same way: it asks a series of questions each week, and they can cover the numbers, where you are, what you have learned, and whether something is or is not working.
 
